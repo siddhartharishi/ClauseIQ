@@ -1,0 +1,636 @@
+{
+    "document_id": "CONTRACT_003",
+    "filename": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf",
+    "contract_title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement",
+    "source_json": "data/raw/cuad/extracted/CUADv1.json",
+    "annotation_source": "CUAD",
+    "annotation_count": 41,
+    "annotations": [
+        {
+            "category": "Document Name",
+            "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "COMMERCIALIZATION AND LICENSE AGREEMENT",
+                    "start": 159,
+                    "end": 198,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Parties",
+            "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Vyera",
+                    "start": 344,
+                    "end": 349,
+                    "span_valid": true
+                },
+                {
+                    "text": "Vyera Pharmaceuticals, LLC",
+                    "start": 344,
+                    "end": 370,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn Inc.",
+                    "start": 424,
+                    "end": 436,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn and Vyera are sometimes referred to herein individually as a \"Party\" and collectively as the \"Parties.\"",
+                    "start": 474,
+                    "end": 585,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn",
+                    "start": 424,
+                    "end": 431,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Agreement Date",
+            "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "December 17, 2019",
+                    "start": 288,
+                    "end": 305,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Effective Date",
+            "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective ",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "December 17, 2019",
+                    "start": 288,
+                    "end": 305,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Expiration Date",
+            "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "The term of this Agreement (\"Term\") shall commence upon the Effective Date and, unless earlier terminated pursuant to this Article 11, shall expire on the last day of the Royalty Term.",
+                    "start": 113969,
+                    "end": 114153,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Renewal Term",
+            "question": "Highlight the parts (if any) of this contract related to \"Renewal Term\" that should be reviewed by a lawyer. Details: What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Notice Period To Terminate Renewal",
+            "question": "Highlight the parts (if any) of this contract related to \"Notice Period To Terminate Renewal\" that should be reviewed by a lawyer. Details: What is the notice period required to terminate renewal?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Governing Law",
+            "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "This Agreement and all disputes arising out of or related to this Agreement or any breach hereof shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice of law principles that would result in the application of the laws of any other jurisdiction.",
+                    "start": 149260,
+                    "end": 149575,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Most Favored Nation",
+            "question": "Highlight the parts (if any) of this contract related to \"Most Favored Nation\" that should be reviewed by a lawyer. Details: Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Non-Compete",
+            "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector? ",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "(c) Vyera breaches its obligations or covenants under Section 2.6 (Competitive Products);",
+                    "start": 116893,
+                    "end": 116982,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn shall have the right to terminate this Agreement in its entirety upon written notice to Vyera on the occurrence of any of the following:",
+                    "start": 116212,
+                    "end": 116356,
+                    "span_valid": true
+                },
+                {
+                    "text": "Except as expressly required under this Agreement, Vyera hereby covenants not to Develop, Manufacture, Commercialize or otherwise exploit a Competitive Product in the Territory during the Royalty Term, including by means of an Affiliate.",
+                    "start": 43779,
+                    "end": 44016,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Exclusivity",
+            "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is there an exclusive dealing  commitment with the counterparty? This includes a commitment to procure all “requirements” from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on  collaborating or working with other parties), whether during the contract or  after the contract ends (or both).",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Vyera shall purchase all of its requirements for supply of Licensed Product exclusively from CytoDyn in accordance with the terms and conditions of the Supply Agreement.",
+                    "start": 63250,
+                    "end": 63419,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn hereby grants to Vyera, and Vyera hereby accepts, an exclusive royalty-bearing license (or sublicense, as the case may be), under the CytoDyn Patents, the CytoDyn Know-How and the Inventions (if any) solely to Commercialize, use, have used, offer for sale and sell Licensed Products in the Field in the Territory.",
+                    "start": 36982,
+                    "end": 37303,
+                    "span_valid": true
+                },
+                {
+                    "text": "Without limiting the foregoing, Vyera shall have the exclusive right and responsibility throughout the Territory for the following: (a) receiving and accepting orders for the Licensed Product from customers; (b) distributing the Licensed Product to customers; (c) controlling invoicing and collection of accounts receivable for Licensed Product sales; (d) recording Licensed Product sales in its books of account for sales (in accordance with Vyera's accounting standards consistently applied (currently GAAP)); (e) subject to Section 5.5, determining pricing for the Licensed Product and all aspects of the promotion (including promotional materials) to be used in Commercializing Licensed Products; (f) negotiating with Third Parties, including without limitation, payors, pharmacy benefit managers and distributors, with respect to sales and distribution of Licensed Product; and (g) paying all rebates, chargebacks and other amounts due to customers in respect of Licensed Products (it being understood that all such amounts shall be deducted in calculating Net Sales).",
+                    "start": 56074,
+                    "end": 57147,
+                    "span_valid": true
+                },
+                {
+                    "text": "In the event that such assignment would be unlawful, Vyera shall, and hereby does, grant to CytoDyn an exclusive, irrevocable, worldwide, sublicensable (including through multiple tiers), transferrable (without consent) royalty free license to any and all right, title and/or interest that it may have in or to an Invention.",
+                    "start": 38696,
+                    "end": 39020,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "No-Solicit Of Customers",
+            "question": "Highlight the parts (if any) of this contract related to \"No-Solicit Of Customers\" that should be reviewed by a lawyer. Details: Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Competitive Restriction Exception",
+            "question": "Highlight the parts (if any) of this contract related to \"Competitive Restriction Exception\" that should be reviewed by a lawyer. Details: This category includes the exceptions or carveouts to Non-Compete, Exclusivity and No-Solicit of Customers above.",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "No-Solicit Of Employees",
+            "question": "Highlight the parts (if any) of this contract related to \"No-Solicit Of Employees\" that should be reviewed by a lawyer. Details: Is there a restriction on a party’s soliciting or hiring employees and/or contractors from the  counterparty, whether during the contract or after the contract ends (or both)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Non-Disparagement",
+            "question": "Highlight the parts (if any) of this contract related to \"Non-Disparagement\" that should be reviewed by a lawyer. Details: Is there a requirement on a party not to disparage the counterparty?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Termination For Convenience",
+            "question": "Highlight the parts (if any) of this contract related to \"Termination For Convenience\" that should be reviewed by a lawyer. Details: Can a party terminate this  contract without cause (solely by giving a notice and allowing a waiting  period to expire)?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "(c) at any time following the second (2nd) anniversary of the First Commercial Sale of the Licensed Product, for any reason or no reason, upon one hundred eighty (180) days' written notice to CytoDyn.",
+                    "start": 115970,
+                    "end": 116170,
+                    "span_valid": true
+                },
+                {
+                    "text": "Vyera shall have the right to terminate this Agreement in its entirety:",
+                    "start": 114883,
+                    "end": 114954,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Rofr/Rofo/Rofn",
+            "question": "Highlight the parts (if any) of this contract related to \"Rofr/Rofo/Rofn\" that should be reviewed by a lawyer. Details: Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Change Of Control",
+            "question": "Highlight the parts (if any) of this contract related to \"Change Of Control\" that should be reviewed by a lawyer. Details: Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "For clarity, nothing in this Agreement shall prohibit Vyera from undergoing any Change of Control, but if Vyera undergoes a Change of Control, it will be subject to Section 2.6.",
+                    "start": 152835,
+                    "end": 153012,
+                    "span_valid": true
+                },
+                {
+                    "text": "In the event that Vyera experiences a Change of Control with a Third Party that is actively engaged in the Development, Manufacture or Commercialization of a Competitive Product, then, Vyera shall either: (a) within ninety (90) days after the closing of such Change of Control, enter into a binding written agreement to sell, transfer, assign or divest all of Vyera's and/or its Affiliate's rights in and to such Competitive Product to a non-Affiliate Third Party and consummate such sale, transfer, assignment or divestiture of said rights not later than ninety (90) days following the date of the binding Agreement; or (b) within six (6) months after the closing of such Change of Control, terminate any and all Development, Manufacturing, Commercialization and/or other exploitation of such Competitive Product; or (c) terminate this Agreement in accordance with Section 11.2(c).",
+                    "start": 44017,
+                    "end": 44899,
+                    "span_valid": true
+                },
+                {
+                    "text": "A Change of Control shall be deemed an assignment for purposes of this Agreement.",
+                    "start": 152343,
+                    "end": 152424,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Anti-Assignment",
+            "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "CytoDyn may assign this Agreement and its rights and obligations hereunder, in whole but not in part, to any Third Party not in a materially worse (financially and otherwise) of performing CytoDyn's obligations hereunder without the prior written consent of Vyera (it being understood that any other assignment of this Agreement or any rights or obligations hereunder shall require the prior written consent of Vyera, not to be unreasonably withheld or delayed).",
+                    "start": 153013,
+                    "end": 153475,
+                    "span_valid": true
+                },
+                {
+                    "text": "Vyera may not assign this Agreement, or any rights or obligations hereunder without the prior written consent of CytoDyn, not to be unreasonably withheld or delayed provided that Vyera may assign this Agreement without CytoDyn's consent to an Affiliate or to a successor to substantially all of the business of Vyera to which this Agreement relates.",
+                    "start": 151993,
+                    "end": 152342,
+                    "span_valid": true
+                },
+                {
+                    "text": "Any assignment or attempted assignment by Vyera in violation of the terms of this Section 14.6 shall be null, void and of no legal effect.",
+                    "start": 152696,
+                    "end": 152834,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Revenue/Profit Sharing",
+            "question": "Highlight the parts (if any) of this contract related to \"Revenue/Profit Sharing\" that should be reviewed by a lawyer. Details: Is one party required to share revenue or profit with the counterparty for any technology, goods, or services?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Vyera shall pay to CytoDyn royalties equal to fifty percent (50%) of Net Sales of Licensed Products in the Territory during the Royalty Term; provided that, after the Step-Down Date, the royalty percentage will be reduced to [***] of Net Sales of Licensed Products in the Territory throughout the remaining period in the Royalty Term.",
+                    "start": 76111,
+                    "end": 76445,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Price Restrictions",
+            "question": "Highlight the parts (if any) of this contract related to \"Price Restrictions\" that should be reviewed by a lawyer. Details: Is there a restriction on the  ability of a party to raise or reduce prices of technology, goods, or  services provided?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Minimum Commitment",
+            "question": "Highlight the parts (if any) of this contract related to \"Minimum Commitment\" that should be reviewed by a lawyer. Details: Is there a minimum order size or minimum amount or units per-time period that one party must buy from the counterparty under the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "(d) Upon [***] written notice, in the event Vyera fails to meet any of the Minimum Requirements and has not cured such failure, to the extent curable, within such notice period;",
+                    "start": 116983,
+                    "end": 117160,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn shall have the right to terminate this Agreement in its entirety upon written notice to Vyera on the occurrence of any of the following:",
+                    "start": 116212,
+                    "end": 116356,
+                    "span_valid": true
+                },
+                {
+                    "text": "Vyera shall conduct the Commercialization activities in accordance with the Commercialization Plan and in performing such activities will ensure that it meets or exceeds the Minimum Requirements.",
+                    "start": 57884,
+                    "end": 58079,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Volume Restriction",
+            "question": "Highlight the parts (if any) of this contract related to \"Volume Restriction\" that should be reviewed by a lawyer. Details: Is there a fee increase or consent requirement, etc. if one party’s use of the product/services exceeds certain threshold?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Ip Ownership Assignment",
+            "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. Details: Does intellectual property created  by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Vyera will, upon reasonable request of CytoDyn, and at CytoDyn's expense, execute or cause to be executed, any assignments, filings, applications or other documents that CytoDyn may require to evidence its rights in the Inventions.",
+                    "start": 39021,
+                    "end": 39252,
+                    "span_valid": true
+                },
+                {
+                    "text": "If Vyera acquires any rights in the Trademarks, by operation of Applicable Law, or otherwise, such rights shall be deemed and are hereby irrevocably assigned to CytoDyn without further action by either Party.",
+                    "start": 60349,
+                    "end": 60557,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn will be the sole owner of all trade dress, logos, slogans, designs and copyrights specifically created by or on behalf of Vyera or used by Vyera on or in connection with the Licensed Products in the Territory.",
+                    "start": 61052,
+                    "end": 61269,
+                    "span_valid": true
+                },
+                {
+                    "text": "To the fullest extent permitted by law, Vyera shall, and hereby does, assign all of its right title and interest in and to any and all Inventions to CytoDyn",
+                    "start": 38538,
+                    "end": 38694,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Joint Ip Ownership",
+            "question": "Highlight the parts (if any) of this contract related to \"Joint Ip Ownership\" that should be reviewed by a lawyer. Details: Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "License Grant",
+            "question": "Highlight the parts (if any) of this contract related to \"License Grant\" that should be reviewed by a lawyer. Details: Does the contract contain a license granted by one party to its counterparty?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Vyera shall have the exclusive right to implement, and subject to Section 5.5, final decision-making authority with respect to, Commercialization of all Licensed Products in the Field and the Territory.",
+                    "start": 55255,
+                    "end": 55457,
+                    "span_valid": true
+                },
+                {
+                    "text": "CytoDyn hereby grants to Vyera, and Vyera hereby accepts, an exclusive royalty-bearing license (or sublicense, as the case may be), under the CytoDyn Patents, the CytoDyn Know-How and the Inventions (if any) solely to Commercialize, use, have used, offer for sale and sell Licensed Products in the Field in the Territory.",
+                    "start": 36982,
+                    "end": 37303,
+                    "span_valid": true
+                },
+                {
+                    "text": "Vyera shall not Commercialize nor shall it authorize the Commercialization of any Licensed Product outside of the Field or outside of the Territory.",
+                    "start": 42707,
+                    "end": 42855,
+                    "span_valid": true
+                },
+                {
+                    "text": "In the event that such assignment would be unlawful, Vyera shall, and hereby does, grant to CytoDyn an exclusive, irrevocable, worldwide, sublicensable (including through multiple tiers), transferrable (without consent) royalty free license to any and all right, title and/or interest that it may have in or to an Invention.",
+                    "start": 38696,
+                    "end": 39020,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Non-Transferable License",
+            "question": "Highlight the parts (if any) of this contract related to \"Non-Transferable License\" that should be reviewed by a lawyer. Details: Does the contract limit the ability of a party to transfer the license being granted to a third party?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "The licenses granted to Vyera under this Agreement shall not be transferrable and/or sublicensable without CytoDyn's written consent, which it may grant, condition or withhold in its sole discretion.",
+                    "start": 37327,
+                    "end": 37526,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Affiliate License-Licensor",
+            "question": "Highlight the parts (if any) of this contract related to \"Affiliate License-Licensor\" that should be reviewed by a lawyer. Details: Does the contract contain a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor? ",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Affiliate License-Licensee",
+            "question": "Highlight the parts (if any) of this contract related to \"Affiliate License-Licensee\" that should be reviewed by a lawyer. Details: Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Unlimited/All-You-Can-Eat-License",
+            "question": "Highlight the parts (if any) of this contract related to \"Unlimited/All-You-Can-Eat-License\" that should be reviewed by a lawyer. Details: Is there a clause granting one party an “enterprise,” “all you can eat” or unlimited usage license?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Irrevocable Or Perpetual License",
+            "question": "Highlight the parts (if any) of this contract related to \"Irrevocable Or Perpetual License\" that should be reviewed by a lawyer. Details: Does the contract contain a  license grant that is irrevocable or perpetual?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Following the expiration of the Royalty Term with respect to the Licensed Product, the licenses granted under Section 2.1 with respect to such Licensed Product in the Field and the Territory shall be non-exclusive, perpetual, irrevocable, fully-paid and royalty-free.",
+                    "start": 76615,
+                    "end": 76882,
+                    "span_valid": true
+                },
+                {
+                    "text": "Upon the expiration of the Royalty Term, the license granted to Vyera under Section 2.1 of this Agreement shall become non-exclusive, fully-paid, royalty free, perpetual and irrevocable.",
+                    "start": 114154,
+                    "end": 114340,
+                    "span_valid": true
+                },
+                {
+                    "text": "In the event that such assignment would be unlawful, Vyera shall, and hereby does, grant to CytoDyn an exclusive, irrevocable, worldwide, sublicensable (including through multiple tiers), transferrable (without consent) royalty free license to any and all right, title and/or interest that it may have in or to an Invention.",
+                    "start": 38696,
+                    "end": 39020,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Source Code Escrow",
+            "question": "Highlight the parts (if any) of this contract related to \"Source Code Escrow\" that should be reviewed by a lawyer. Details: Is one party required to deposit its source code into escrow with a third party, which can be released to the counterparty upon the occurrence of certain events (bankruptcy,  insolvency, etc.)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Post-Termination Services",
+            "question": "Highlight the parts (if any) of this contract related to \"Post-Termination Services\" that should be reviewed by a lawyer. Details: Is a party subject to obligations after the termination or expiration of a contract, including any post-termination transition, payment, transfer of IP, wind-down, last-buy, or similar commitments?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "In the event of a termination by Vyera under Section 11.2, the following terms shall apply: (i) at CytoDyn's request, the Parties will negotiate in good faith a transition services agreement (the \"Transition Services Agreement\"), under which Vyera will provide certain Commercialization services to CytoDyn in connection with CytoDyn efforts to Commercialize the Licensed Product in the Field in the Territory; (ii) the services to be provided by Vyera pursuant to the Transition Services Agreement (the \"Transition Services\") will be negotiated in good faith taking into account (A) the activities undertaken by Vyera in connection with the Commercialization of Licensed Product during the Term and (B) Vyera's then-existing resources and capabilities (it being understood and agreed that Vyera shall not (x) be required to hire any new employees or enter into any new agreements with Third Parties in order to provide the Transition Services or (y) terminate any employee or agreement the primary purpose of which is to circumvent its obligations to provide the Transition Services); (iii) the Transition Services Agreement will require Vyera to provide Transition Services for a period of up to six (6) months from the effective date of termination; provided that CytoDyn will have the ability to terminate Transition Services on a service-by-service basis as they are transitioned; and (iv) Transition Services will be reimbursed at Vyera's actual cost plus ten percent (10%) by CytoDyn. (v) At CytoDyn's reasonable request and subject to the terms of the applicable agreement, Vyera will use its reasonable best efforts to assign to CytoDyn any Third Party agreements that relate to the Transition Services matters solely for Licensed Product in the Territory in the Field.",
+                    "start": 124814,
+                    "end": 126592,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Audit Rights",
+            "question": "Highlight the parts (if any) of this contract related to \"Audit Rights\" that should be reviewed by a lawyer. Details: Does a party have the right to  audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Upon reasonable prior notice, but not more than once per Calendar Year, such records of Vyera and its Affiliates shall be available during Vyera's and its Affiliates regular business hours for a period of three (3) years from the end of the Calendar Year to which they pertain for examination at the expense of CytoDyn by an independent certified public accountant selected by CytoDyn and reasonably acceptable to Vyera, for the sole purpose of verifying the accuracy of the financial reports and correctness of the payments furnished by Vyera pursuant to this Agreement.",
+                    "start": 83048,
+                    "end": 83619,
+                    "span_valid": true
+                },
+                {
+                    "text": "To the extent permitted under Applicable Law and, if applicable, its relevant Third Party agreements, (a) CytoDyn shall provide Vyera with reasonable advance notice of any scheduled regulatory inspection of CytoDyn or Third Party Manufacturing facilities used for supply of the Licensed Product as contemplated by Article 6, and (b) Vyera shall be allowed to participate in any pre-approval readiness activities and audits for CytoDyn or its Third Party Manufacturing facilities.",
+                    "start": 65889,
+                    "end": 66368,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Uncapped Liability",
+            "question": "Highlight the parts (if any) of this contract related to \"Uncapped Liability\" that should be reviewed by a lawyer. Details: Is a party’s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "EXCEPT FOR A PARTY'S OBLIGATIONS SET FORTH IN THIS ARTICLE 13, AND ANY BREACH OF ARTICLE 10 (CONFIDENTIALITY), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER PARTY (OR THE OTHER PARTY'S AFFILIATES OR SUBLICENSEES) IN CONNECTION WITH THIS AGREEMENT FOR LOST REVENUE, LOST PROFITS, LOST ROYALTIES, LOST SAVINGS, LOSS OF USE, DAMAGE TO GOODWILL, OR ANY CONSEQUENTIAL, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE OR INDIRECT DAMAGES IN CONNECTION WITH THIS AGREEMENT, HOWEVER CAUSED, UNDER ANY THEORY OF LIABILITY, INCLUDING CONTRACT, NEGLIGENCE, OR STRICT LIABILITY, EVEN IF THAT PARTY HAS BEEN PLACED ON NOTICE OF THE POSSIBILITY OF SUCH DAMAGES.",
+                    "start": 147144,
+                    "end": 147791,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Cap On Liability",
+            "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details: Does the contract include a cap on liability upon the breach of a party’s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "EXCEPT FOR A PARTY'S OBLIGATIONS SET FORTH IN THIS ARTICLE 13, AND ANY BREACH OF ARTICLE 10 (CONFIDENTIALITY), IN NO EVENT WILL EITHER PARTY BE LIABLE TO THE OTHER PARTY (OR THE OTHER PARTY'S AFFILIATES OR SUBLICENSEES) IN CONNECTION WITH THIS AGREEMENT FOR LOST REVENUE, LOST PROFITS, LOST ROYALTIES, LOST SAVINGS, LOSS OF USE, DAMAGE TO GOODWILL, OR ANY CONSEQUENTIAL, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE OR INDIRECT DAMAGES IN CONNECTION WITH THIS AGREEMENT, HOWEVER CAUSED, UNDER ANY THEORY OF LIABILITY, INCLUDING CONTRACT, NEGLIGENCE, OR STRICT LIABILITY, EVEN IF THAT PARTY HAS BEEN PLACED ON NOTICE OF THE POSSIBILITY OF SUCH DAMAGES.",
+                    "start": 147144,
+                    "end": 147791,
+                    "span_valid": true
+                },
+                {
+                    "text": "FOR CLARITY AND NOTWITHSTANDING THE PROVISIONS OF THE FIRST SENTENCE OF THIS SECTION 13.5, ROYALTIES AND MILESTONES PAYABLE TO CYTODYN IN CONNECTION WITH VYERA'S COMMERCIALIZATION OF LICENSED PRODUCTS IN ACCORDANCE WITH THE TERMS OF THIS AGREEMENT COULD CONSTITUTE DIRECT DAMAGES TO THE EXTENT AWARDED IN ACCORDANCE WITH ARTICLE 12.",
+                    "start": 147792,
+                    "end": 148124,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Liquidated Damages",
+            "question": "Highlight the parts (if any) of this contract related to \"Liquidated Damages\" that should be reviewed by a lawyer. Details: Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Warranty Duration",
+            "question": "Highlight the parts (if any) of this contract related to \"Warranty Duration\" that should be reviewed by a lawyer. Details: What is the duration of any  warranty against defects or errors in technology, products, or services  provided under the contract?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Insurance",
+            "question": "Highlight the parts (if any) of this contract related to \"Insurance\" that should be reviewed by a lawyer. Details: Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Each Party shall provide a certificate of insurance (or evidence of self-insurance) evidencing such coverage to the other Party upon reques",
+                    "start": 146303,
+                    "end": 146442,
+                    "span_valid": true
+                },
+                {
+                    "text": "Each Party shall provide the other Party with prompt written notice of any cancellation, non-renewal or material change in such insurance that could materially adversely affect the rights of the other Party hereunder, and shall provide such notice within thirty (30) days after any such cancellation, non-renewal or material change.",
+                    "start": 146780,
+                    "end": 147112,
+                    "span_valid": true
+                },
+                {
+                    "text": "Each Party, at its own expense, shall maintain comprehensive general liability, product liability and other appropriate insurance for the activities such Party undertakes pursuant to this Agreement, from reputable and financially secure insurance carriers in a form and at levels consistent with sound business practice and adequate in light of its obligations under this Agreement.",
+                    "start": 145920,
+                    "end": 146302,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Covenant Not To Sue",
+            "question": "Highlight the parts (if any) of this contract related to \"Covenant Not To Sue\" that should be reviewed by a lawyer. Details: Is a party restricted from contesting the validity of the counterparty’s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "CytoDyn shall have the right to terminate this Agreement in its entirety upon written notice to Vyera on the occurrence of any of the following: (a) Vyera or any of its Affiliates directly or indirectly, challenges, disputes, or assists any Third Party to dispute or challenge, in a legal or administrative proceeding the patentability, enforceability or validity of any CytoDyn Patents;",
+                    "start": 116212,
+                    "end": 116599,
+                    "span_valid": true
+                },
+                {
+                    "text": "Neither Vyera, nor any of its Affiliates shall directly or indirectly, challenge, or assist any Third Party to dispute or challenge, in a legal or administrative proceeding the patentability, enforceability or validity of any CytoDyn Patents.",
+                    "start": 99759,
+                    "end": 100001,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Third Party Beneficiary",
+            "question": "Highlight the parts (if any) of this contract related to \"Third Party Beneficiary\" that should be reviewed by a lawyer. Details: Is there a non-contracting party who is a beneficiary to some or all of the clauses in the contract and therefore can enforce its rights against a contracting party?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        }
+    ],
+    "validation": {
+        "total_answers": 52,
+        "invalid_spans": 0
+    }
+}

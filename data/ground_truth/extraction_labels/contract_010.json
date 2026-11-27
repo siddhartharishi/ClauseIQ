@@ -1,0 +1,571 @@
+{
+    "document_id": "CONTRACT_010",
+    "filename": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement.pdf",
+    "contract_title": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement",
+    "source_json": "data/raw/cuad/extracted/CUADv1.json",
+    "annotation_source": "CUAD",
+    "annotation_count": 41,
+    "annotations": [
+        {
+            "category": "Document Name",
+            "question": "Highlight the parts (if any) of this contract related to \"Document Name\" that should be reviewed by a lawyer. Details: The name of the contract",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "GLOBAL MASTER SUPPLY AGREEMENT",
+                    "start": 206,
+                    "end": 236,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Parties",
+            "question": "Highlight the parts (if any) of this contract related to \"Parties\" that should be reviewed by a lawyer. Details: The two or more parties who signed the contract",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "West Pharmaceutical Services, Inc.",
+                    "start": 590,
+                    "end": 624,
+                    "span_valid": true
+                },
+                {
+                    "text": "Seller",
+                    "start": 382,
+                    "end": 388,
+                    "span_valid": true
+                },
+                {
+                    "text": "ExxonMobil Chemical Company",
+                    "start": 313,
+                    "end": 340,
+                    "span_valid": true
+                },
+                {
+                    "text": "on behalf of itself and in the interest of the ExxonMobil affiliates listed on Attachment B (each an \"ExxonMobil Selling Affiliate\" or \"EMCC/A\" or collectively, \"ExxonMobil Selling Affiliates\"),",
+                    "start": 391,
+                    "end": 585,
+                    "span_valid": true
+                },
+                {
+                    "text": "Buyer",
+                    "start": 627,
+                    "end": 632,
+                    "span_valid": true
+                },
+                {
+                    "text": "on behalf of itself and the Buyer affiliates listed on Attachment C (each a \"Buyer Affiliate\" or \"West/A\" or collectively, \"Buyer Affiliates\").",
+                    "start": 636,
+                    "end": 779,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Agreement Date",
+            "question": "Highlight the parts (if any) of this contract related to \"Agreement Date\" that should be reviewed by a lawyer. Details: The date of the contract",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "January 10, 2020",
+                    "start": 26256,
+                    "end": 26272,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Effective Date",
+            "question": "Highlight the parts (if any) of this contract related to \"Effective Date\" that should be reviewed by a lawyer. Details: The date when the contract is effective ",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Effective Date: January 1, 2019",
+                    "start": 10277,
+                    "end": 10308,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Expiration Date",
+            "question": "Highlight the parts (if any) of this contract related to \"Expiration Date\" that should be reviewed by a lawyer. Details: On what date will the contract's initial term expire?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Termination Date: December 31, 2023",
+                    "start": 10310,
+                    "end": 10345,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Renewal Term",
+            "question": "Highlight the parts (if any) of this contract related to \"Renewal Term\" that should be reviewed by a lawyer. Details: What is the renewal term after the initial term expires? This includes automatic extensions and unilateral extensions with prior notice.",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Notice Period To Terminate Renewal",
+            "question": "Highlight the parts (if any) of this contract related to \"Notice Period To Terminate Renewal\" that should be reviewed by a lawyer. Details: What is the notice period required to terminate renewal?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Governing Law",
+            "question": "Highlight the parts (if any) of this contract related to \"Governing Law\" that should be reviewed by a lawyer. Details: Which state/country's law governs the interpretation of the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "This Agreement between EM and Buyer shall be governed by the laws of Belgium (excluding its rules on conflict of laws).",
+                    "start": 81715,
+                    "end": 81834,
+                    "span_valid": true
+                },
+                {
+                    "text": "This Agreement shall be governed by Singapore law, without regard to its conflict of laws principles.",
+                    "start": 62199,
+                    "end": 62300,
+                    "span_valid": true
+                },
+                {
+                    "text": "The parties' rights and obligations hereunder shall be construed and enforced under the laws of the State of Texas, U.S.A., without regard to conflict of laws principles. Incoterms 2010 (or any subsequent revision thereof) (\"Incoterms\") shall also apply; provided, however, that Incoterms shall apply only to the extent specified in the agreement hereof, and provided, further, that in the event of a conflict between Incoterms and the laws of the State of Texas, U.S.A., the latter shall govern.",
+                    "start": 41972,
+                    "end": 42468,
+                    "span_valid": true
+                },
+                {
+                    "text": "This Agreement shall be governed and construed in accordance with the law set forth in the ExxonMobil Selling Affiliate's general terms and conditions, as applicable.",
+                    "start": 24273,
+                    "end": 24439,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Most Favored Nation",
+            "question": "Highlight the parts (if any) of this contract related to \"Most Favored Nation\" that should be reviewed by a lawyer. Details: Is there a clause that if a third party gets better terms on the licensing or sale of technology/goods/services described in the contract, the buyer of such technology/goods/services under the contract shall be entitled to those better terms?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Non-Compete",
+            "question": "Highlight the parts (if any) of this contract related to \"Non-Compete\" that should be reviewed by a lawyer. Details: Is there a restriction on the ability of a party to compete with the counterparty or operate in a certain geography or business or technology sector? ",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Exclusivity",
+            "question": "Highlight the parts (if any) of this contract related to \"Exclusivity\" that should be reviewed by a lawyer. Details: Is there an exclusive dealing  commitment with the counterparty? This includes a commitment to procure all “requirements” from one party of certain technology, goods, or services or a prohibition on licensing or selling technology, goods or services to third parties, or a prohibition on  collaborating or working with other parties), whether during the contract or  after the contract ends (or both).",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "No-Solicit Of Customers",
+            "question": "Highlight the parts (if any) of this contract related to \"No-Solicit Of Customers\" that should be reviewed by a lawyer. Details: Is a party restricted from contracting or soliciting customers or partners of the counterparty, whether during the contract or after the contract ends (or both)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Competitive Restriction Exception",
+            "question": "Highlight the parts (if any) of this contract related to \"Competitive Restriction Exception\" that should be reviewed by a lawyer. Details: This category includes the exceptions or carveouts to Non-Compete, Exclusivity and No-Solicit of Customers above.",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "No-Solicit Of Employees",
+            "question": "Highlight the parts (if any) of this contract related to \"No-Solicit Of Employees\" that should be reviewed by a lawyer. Details: Is there a restriction on a party’s soliciting or hiring employees and/or contractors from the  counterparty, whether during the contract or after the contract ends (or both)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Non-Disparagement",
+            "question": "Highlight the parts (if any) of this contract related to \"Non-Disparagement\" that should be reviewed by a lawyer. Details: Is there a requirement on a party not to disparage the counterparty?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Termination For Convenience",
+            "question": "Highlight the parts (if any) of this contract related to \"Termination For Convenience\" that should be reviewed by a lawyer. Details: Can a party terminate this  contract without cause (solely by giving a notice and allowing a waiting  period to expire)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Rofr/Rofo/Rofn",
+            "question": "Highlight the parts (if any) of this contract related to \"Rofr/Rofo/Rofn\" that should be reviewed by a lawyer. Details: Is there a clause granting one party a right of first refusal, right of first offer or right of first negotiation to purchase, license, market, or distribute equity interest, technology, assets, products or services?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Change Of Control",
+            "question": "Highlight the parts (if any) of this contract related to \"Change Of Control\" that should be reviewed by a lawyer. Details: Does one party have the right to terminate or is consent or notice required of the counterparty if such party undergoes a change of control, such as a merger, stock sale, transfer of all or substantially all of its assets or business, or assignment by operation of law?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Promptly after any public announcement regarding any proposed transaction that would result in a Change in Circumstances, Buyer/Buyer Affiliates shall notify Seller/ExxonMobil Selling Affiliates, in writing, of the nature of such transaction, the parties thereto and the proposed date of consummation",
+                    "start": 18998,
+                    "end": 19298,
+                    "span_valid": true
+                },
+                {
+                    "text": "If Seller elects to exercise any of its rights under the preceding paragraph, Seller shall so notify Buyer, in writing, within forty-five (45) days after receipt of Buyer's notice.",
+                    "start": 31039,
+                    "end": 31219,
+                    "span_valid": true
+                },
+                {
+                    "text": "As used above, \"Change in Circumstances\" means any of the following: (i) any transaction, or series of transactions, that would result in the transfer of at least twenty-five percent (25%) of the equity interest in Buyer/Buyer Affiliates (or of at least twenty-five percent (25%) of the equity interest in any business entity that owns or controls, directly or indirectly, at least fifty percent (50%) of the equity interest in Buyer/Buyer Affiliates (\"Buyer's Parent\")) to a single transferee or multiple transferees under common control; (ii) any transaction that would result in Buyer's /Buyer Affiliates' (or Buyer's Parent's) merging with one or more other entities; or (iii) any transaction not in the ordinary course of Buyer's/Buyer Affiliates (or Buyer's Parent's) business that calls for the sale, purchase or other transfer of one or more significant assets, including (without limitation) manufacturing facilities and ownership interests in other business entities.",
+                    "start": 19577,
+                    "end": 20554,
+                    "span_valid": true
+                },
+                {
+                    "text": "Promptly after any public announcement regarding any proposed transaction that would result in a Change in Circumstances, Buyer shall notify Seller, in writing, of the nature of such transaction, the parties thereto and the proposed date of consummation.",
+                    "start": 30784,
+                    "end": 31038,
+                    "span_valid": true
+                },
+                {
+                    "text": "Together with such notification, the Affected Party will supply the other party with sufficient information to allow that other party to reasonably assess the impact that such Change of Control may have on it and/or its Affiliates, on the Affected Party's creditworthiness, and on the Affected Party's ability to perform its obligations under this Agreement.",
+                    "start": 79758,
+                    "end": 80116,
+                    "span_valid": true
+                },
+                {
+                    "text": "In the event that the other party concludes in its sole discretion that such Change of Control, if it is implemented: (a) may result in it and/or its Affiliates being subjected to any fact, matter, event, circumstance, condition or change which materially and adversely affects, or could reasonably be expected to materially and adversely affect, individually or in aggregate, the business, operations, assets, liabilities, condition (whether financial, trading or otherwise), prospects or operating results of it and/or its Affiliates; (b) that the Affected Party's creditworthiness may be reduced; and/or (c) that the Affected Party's ability to perform its obligations under the Agreement may be negatively affected;\n\nthen the other party may (but is not obliged to) terminate this Agreement forthwith upon notice to the Affected Party. Such termination is without prejudice to the rights and obligations of the parties that have accrued up to and including the date of termination.",
+                    "start": 80117,
+                    "end": 81102,
+                    "span_valid": true
+                },
+                {
+                    "text": "If Seller/ExxonMobil Selling Affiliates elects to exercise any of its rights under the preceding paragraph, Seller/ExxonMobil Selling Affiliates shall so notify Buyer/Buyer Affiliates, in writing, within forty-five (45) days after receipt of Buyer's/Buyer Affiliates' notice.",
+                    "start": 19300,
+                    "end": 19575,
+                    "span_valid": true
+                },
+                {
+                    "text": "In connection with any Change in Circumstances (as defined below), and without limiting Seller's other rights under this Agreement or applicable law, Seller shall have the right: (i) to terminate this Agreement and accelerate all amounts due from Buyer hereunder, making them immediately payable; (ii) to modify the payment terms hereunder; and/or (iii) to require Buyer to pay in advance for shipments hereunder.",
+                    "start": 30369,
+                    "end": 30782,
+                    "span_valid": true
+                },
+                {
+                    "text": "Notwithstanding anything to the contrary in Attachments A, G or H, in connection with any Change in Circumstances (as defined below), and without limiting Seller's/ExxonMobil Selling Affiliate's other rights under this Agreement or applicable law, Seller/ExxonMobil Selling Affiliates shall have the right: (i) only if required to enable Seller/ExxonMobil Selling Affiliate to comply with applicable laws and regulations, to terminate this Agreement and accelerate all amounts due from Buyer hereunder, making them immediately payable (ii) to modify the payment terms hereunder; and/or (iii) to require that Buyer/Buyer Affiliates pay in advance for shipments hereunder.",
+                    "start": 18326,
+                    "end": 18996,
+                    "span_valid": true
+                },
+                {
+                    "text": "To the extent permitted by law, in the event that a party becomes aware that it will or may undergo a Change of Control (\"Affected Party\") within the following three (3) Months, the Affected Party will notify the other party without delay after it becomes so aware.",
+                    "start": 79492,
+                    "end": 79757,
+                    "span_valid": true
+                },
+                {
+                    "text": "As used above, \"Change of Control\" means any of the following: (i) any transaction, or series of transactions, that would result in the transfer of at least fifty percent (50%) of the equity interest in a party (or of at least fifty percent (50%) of the equity interest in any business entity that owns or controls, directly or indirectly, at least fifty percent (50%) of the equity interest in a party (\"Party's Parent\")) to a single transferee or multiple transferees under common control; (ii) any transaction that would result in a Party's (or Party's Parent's) merging with one or more other entities.",
+                    "start": 81103,
+                    "end": 81709,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Anti-Assignment",
+            "question": "Highlight the parts (if any) of this contract related to \"Anti-Assignment\" that should be reviewed by a lawyer. Details: Is consent or notice required of a party if the contract is assigned to a third party?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "This Agreement shall not be assigned, in whole or in part, by either party without the prior consent of the other party, but shall be binding upon and shall inure to the benefit of the legal successors of the respective parties hereto; except that Seller may assign this Agreement, in whole or in part, to any affiliate.",
+                    "start": 62611,
+                    "end": 62931,
+                    "span_valid": true
+                },
+                {
+                    "text": "Neither party may assign this Agreement without the written consent of the other party save in the case where such assignment is to an EM Affiliate and prior written notice has been given to the Buyer.",
+                    "start": 77601,
+                    "end": 77802,
+                    "span_valid": true
+                },
+                {
+                    "text": "This Agreement shall not be assigned in whole or in part by Buyer or Seller without the written consent of the other party and any attempted assignment without such consent shall be void and of no effect, except that Seller may assign all of its rights and obligations hereunder to any entity of which Exxon Mobil Corporation owns, directly or indirectly, at least fifty percent (50%) of the shares or other indicia of equity having the right to elect such entity's board of directors or other governing body.",
+                    "start": 43207,
+                    "end": 43716,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Revenue/Profit Sharing",
+            "question": "Highlight the parts (if any) of this contract related to \"Revenue/Profit Sharing\" that should be reviewed by a lawyer. Details: Is one party required to share revenue or profit with the counterparty for any technology, goods, or services?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Price Restrictions",
+            "question": "Highlight the parts (if any) of this contract related to \"Price Restrictions\" that should be reviewed by a lawyer. Details: Is there a restriction on the  ability of a party to raise or reduce prices of technology, goods, or  services provided?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Minimum Commitment",
+            "question": "Highlight the parts (if any) of this contract related to \"Minimum Commitment\" that should be reviewed by a lawyer. Details: Is there a minimum order size or minimum amount or units per-time period that one party must buy from the counterparty under the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "Subject to this Agreement's terms and conditions, Buyer Affiliates shall purchase and ExxonMobil Selling Affiliates shall sell the yearly minimum amount of Product amounts (in the aggregate) listed above",
+                    "start": 1382,
+                    "end": 1585,
+                    "span_valid": true
+                },
+                {
+                    "text": "In accordance with the provisions of this Agreement, ExxonMobil Selling Affiliates agree to sell to Buyer Affiliates, and Buyer Affiliates agree to purchase from ExxonMobil Selling Affiliates, the following product(s) (collectively, \"Product\"):\n\nProducts Quantity [Metric Tons / Year] Container PackageYear 2019 2020 2021 2022 2023 [*****] [*****] Minimum Maximum [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] Leased metal crates",
+                    "start": 808,
+                    "end": 1271,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Volume Restriction",
+            "question": "Highlight the parts (if any) of this contract related to \"Volume Restriction\" that should be reviewed by a lawyer. Details: Is there a fee increase or consent requirement, etc. if one party’s use of the product/services exceeds certain threshold?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "In accordance with the provisions of this Agreement, ExxonMobil Selling Affiliates agree to sell to Buyer Affiliates, and Buyer Affiliates agree to purchase from ExxonMobil Selling Affiliates, the following product(s) (collectively, \"Product\"):\n\nProducts Quantity [Metric Tons / Year] Container PackageYear 2019 2020 2021 2022 2023 [*****] [*****] Minimum Maximum [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] [*****] Leased metal crates",
+                    "start": 808,
+                    "end": 1271,
+                    "span_valid": true
+                },
+                {
+                    "text": "Buyer or Buyer Affiliates may request to purchase amounts over the Product maximum amounts per year, however, it shall be solely within Seller or any ExxonMobil Selling Affiliate's discretion whether and under which conditions to accommodate Buyer's request.",
+                    "start": 1587,
+                    "end": 1845,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Ip Ownership Assignment",
+            "question": "Highlight the parts (if any) of this contract related to \"Ip Ownership Assignment\" that should be reviewed by a lawyer. Details: Does intellectual property created  by one party become the property of the counterparty, either per the terms of the contract or upon the occurrence of certain events?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Joint Ip Ownership",
+            "question": "Highlight the parts (if any) of this contract related to \"Joint Ip Ownership\" that should be reviewed by a lawyer. Details: Is there any clause providing for joint or shared ownership of intellectual property between the parties to the contract?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "License Grant",
+            "question": "Highlight the parts (if any) of this contract related to \"License Grant\" that should be reviewed by a lawyer. Details: Does the contract contain a license granted by one party to its counterparty?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Non-Transferable License",
+            "question": "Highlight the parts (if any) of this contract related to \"Non-Transferable License\" that should be reviewed by a lawyer. Details: Does the contract limit the ability of a party to transfer the license being granted to a third party?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Affiliate License-Licensor",
+            "question": "Highlight the parts (if any) of this contract related to \"Affiliate License-Licensor\" that should be reviewed by a lawyer. Details: Does the contract contain a license grant by affiliates of the licensor or that includes intellectual property of affiliates of the licensor? ",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Affiliate License-Licensee",
+            "question": "Highlight the parts (if any) of this contract related to \"Affiliate License-Licensee\" that should be reviewed by a lawyer. Details: Does the contract contain a license grant to a licensee (incl. sublicensor) and the affiliates of such licensee/sublicensor?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Unlimited/All-You-Can-Eat-License",
+            "question": "Highlight the parts (if any) of this contract related to \"Unlimited/All-You-Can-Eat-License\" that should be reviewed by a lawyer. Details: Is there a clause granting one party an “enterprise,” “all you can eat” or unlimited usage license?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Irrevocable Or Perpetual License",
+            "question": "Highlight the parts (if any) of this contract related to \"Irrevocable Or Perpetual License\" that should be reviewed by a lawyer. Details: Does the contract contain a  license grant that is irrevocable or perpetual?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Source Code Escrow",
+            "question": "Highlight the parts (if any) of this contract related to \"Source Code Escrow\" that should be reviewed by a lawyer. Details: Is one party required to deposit its source code into escrow with a third party, which can be released to the counterparty upon the occurrence of certain events (bankruptcy,  insolvency, etc.)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Post-Termination Services",
+            "question": "Highlight the parts (if any) of this contract related to \"Post-Termination Services\" that should be reviewed by a lawyer. Details: Is a party subject to obligations after the termination or expiration of a contract, including any post-termination transition, payment, transfer of IP, wind-down, last-buy, or similar commitments?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Audit Rights",
+            "question": "Highlight the parts (if any) of this contract related to \"Audit Rights\" that should be reviewed by a lawyer. Details: Does a party have the right to  audit the books, records, or physical locations of the counterparty to ensure compliance with the contract?",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "The frequency of such audits shall not exceed one audit per site within three years",
+                    "start": 11907,
+                    "end": 11990,
+                    "span_valid": true
+                },
+                {
+                    "text": "On request of Buyer, Buyer is allowed to carry out on-site manufacturing and quality audits in manufacturing units where Products are produced.",
+                    "start": 11763,
+                    "end": 11906,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Uncapped Liability",
+            "question": "Highlight the parts (if any) of this contract related to \"Uncapped Liability\" that should be reviewed by a lawyer. Details: Is a party’s liability uncapped upon the breach of its obligation in the contract? This also includes uncap liability for a particular type of breach such as IP infringement or breach of confidentiality obligation.",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Cap On Liability",
+            "question": "Highlight the parts (if any) of this contract related to \"Cap On Liability\" that should be reviewed by a lawyer. Details: Does the contract include a cap on liability upon the breach of a party’s obligation? This includes time limitation for the counterparty to bring claims or maximum amount for recovery.",
+            "paragraph_index": 0,
+            "is_present": true,
+            "answers": [
+                {
+                    "text": "IN NO EVENT SHALL SELLER BE LIABLE FOR SPECIAL, INCIDENTAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES.",
+                    "start": 35144,
+                    "end": 35239,
+                    "span_valid": true
+                },
+                {
+                    "text": "Any cause of action that Buyer may have against Seller and which may arise in connection with the transaction(s) specified herein must be commenced within two (2) years after the cause of action has accrued.",
+                    "start": 35240,
+                    "end": 35447,
+                    "span_valid": true
+                },
+                {
+                    "text": "Defective or nonconforming Product shall be replaced by Seller without additional charge, or in lieu thereof, at Seller's option, Seller may refund the purchase price upon return of such Product at Seller's expense and such refund or replacement shall constitute Buyer's sole and exclusive remedy.",
+                    "start": 34473,
+                    "end": 34770,
+                    "span_valid": true
+                },
+                {
+                    "text": "Claims by Buyer are waived unless made in writing within 150 days from date of (non-) delivery.",
+                    "start": 73876,
+                    "end": 73971,
+                    "span_valid": true
+                },
+                {
+                    "text": "EM's maximum liability for all claims for any reason is the sales price of the product involved and EM shall not be liable for indirect or consequential damage.",
+                    "start": 73715,
+                    "end": 73875,
+                    "span_valid": true
+                },
+                {
+                    "text": "In no event shall either party be responsible for any special, punitive, or consequential damages whatsoever.",
+                    "start": 24949,
+                    "end": 25058,
+                    "span_valid": true
+                },
+                {
+                    "text": "All claims for any cause whatsoever, whether based in contract, negligence or other tort, strict liability, breach of warranty or otherwise, shall be deemed waived unconditionally and absolutely unless Seller receives written notice of such claim not later than one hundred fifty (150) days after Buyer's receipt of Product as to which such claim is made.",
+                    "start": 34117,
+                    "end": 34472,
+                    "span_valid": true
+                },
+                {
+                    "text": "Seller's total liability for all claims arising hereunder or connected with the products sold hereunder, whether based in contract, tort or otherwise, shall be no greater than an amount equal to the purchase price of the products to which any such claims relate, or at the Seller's option, and only in the case of claims regarding defective or non-conforming product, to replacement of such products, provided that in all cases Buyer shall be under an obligation to mitigate any loss as far as possible. Seller shall not in any event be liable for any special, incidental, exemplary or consequential damages.",
+                    "start": 55988,
+                    "end": 56596,
+                    "span_valid": true
+                },
+                {
+                    "text": "NOTWITHSTANDING THE ABOVE AND REGARDLESS OF THE CIRCUMSTANCES, SELLER'S TOTAL LIABILITY TO BUYER FOR ANY AND ALL CLAIMS, LOSSES OR DAMAGES ARISING OUT OF ANY CAUSE WHATSOEVER, WHETHER BASED IN CONTRACT, NEGLIGENCE OR OTHER TORT, STRICT LIABILITY, BREACH OF WARRANTY OR OTHERWISE, SHALL IN NO EVENT EXCEED THE PURCHASE PRICE OF PRODUCT IN RESPECT TO WHICH SUCH CAUSE AROSE",
+                    "start": 34771,
+                    "end": 35142,
+                    "span_valid": true
+                }
+            ]
+        },
+        {
+            "category": "Liquidated Damages",
+            "question": "Highlight the parts (if any) of this contract related to \"Liquidated Damages\" that should be reviewed by a lawyer. Details: Does the contract contain a clause that would award either party liquidated damages for breach or a fee upon the termination of a contract (termination fee)?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Warranty Duration",
+            "question": "Highlight the parts (if any) of this contract related to \"Warranty Duration\" that should be reviewed by a lawyer. Details: What is the duration of any  warranty against defects or errors in technology, products, or services  provided under the contract?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Insurance",
+            "question": "Highlight the parts (if any) of this contract related to \"Insurance\" that should be reviewed by a lawyer. Details: Is there a requirement for insurance that must be maintained by one party for the benefit of the counterparty?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Covenant Not To Sue",
+            "question": "Highlight the parts (if any) of this contract related to \"Covenant Not To Sue\" that should be reviewed by a lawyer. Details: Is a party restricted from contesting the validity of the counterparty’s ownership of intellectual property or otherwise bringing a claim against the counterparty for matters unrelated to the contract?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        },
+        {
+            "category": "Third Party Beneficiary",
+            "question": "Highlight the parts (if any) of this contract related to \"Third Party Beneficiary\" that should be reviewed by a lawyer. Details: Is there a non-contracting party who is a beneficiary to some or all of the clauses in the contract and therefore can enforce its rights against a contracting party?",
+            "paragraph_index": 0,
+            "is_present": false,
+            "answers": []
+        }
+    ],
+    "validation": {
+        "total_answers": 43,
+        "invalid_spans": 0
+    }
+}
