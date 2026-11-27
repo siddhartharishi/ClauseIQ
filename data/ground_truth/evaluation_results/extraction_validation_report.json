@@ -1,0 +1,128 @@
+{
+    "contracts_validated": 10,
+    "total_expected_answers": 398,
+    "total_matched_answers": 396,
+    "total_missing_answers": 0,
+    "overall_match_percentage": 99.5,
+    "contract_results": [
+        {
+            "document_id": "CONTRACT_001",
+            "contract_title": "AgapeAtpCorp_20191202_10-KA_EX-10.1_11911128_EX-10.1_Supply Agreement",
+            "total_answers": 31,
+            "matched_answers": 31,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_002",
+            "contract_title": "AudibleInc_20001113_10-Q_EX-10.32_2599586_EX-10.32_Co-Branding Agreement_ Marketing Agreement_ Investment Distribution Agreement",
+            "total_answers": 47,
+            "matched_answers": 47,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_003",
+            "contract_title": "CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement",
+            "total_answers": 52,
+            "matched_answers": 52,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_004",
+            "contract_title": "EhaveInc_20190515_20-F_EX-4.44_11678816_EX-4.44_License Agreement_ Reseller Agreement",
+            "total_answers": 62,
+            "matched_answers": 62,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_005",
+            "contract_title": "IdeanomicsInc_20151124_8-K_EX-10.2_9354744_EX-10.2_Content License Agreement",
+            "total_answers": 24,
+            "matched_answers": 24,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_006",
+            "contract_title": "LohaCompanyltd_20191209_F-1_EX-10.16_11917878_EX-10.16_Supply Agreement",
+            "total_answers": 7,
+            "matched_answers": 7,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_007",
+            "contract_title": "NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement",
+            "total_answers": 11,
+            "matched_answers": 11,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_008",
+            "contract_title": "ReynoldsConsumerProductsInc_20191115_S-1_EX-10.18_11896469_EX-10.18_Supply Agreement",
+            "total_answers": 26,
+            "matched_answers": 26,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        },
+        {
+            "document_id": "CONTRACT_009",
+            "contract_title": "UpjohnInc_20200121_10-12G_EX-2.6_11948692_EX-2.6_Manufacturing Agreement_ Supply Agreement",
+            "total_answers": 95,
+            "matched_answers": 93,
+            "missing_count": 0,
+            "match_percentage": 97.89,
+            "missing_answers": [],
+            "manual_review_count": 2,
+            "manual_review_answers": [
+                {
+                    "category": "Agreement Date",
+                    "expected_text": "[●]"
+                },
+                {
+                    "category": "Effective Date",
+                    "expected_text": "[●]"
+                }
+            ]
+        },
+        {
+            "document_id": "CONTRACT_010",
+            "contract_title": "WestPharmaceuticalServicesInc_20200116_8-K_EX-10.1_11947529_EX-10.1_Supply Agreement",
+            "total_answers": 43,
+            "matched_answers": 43,
+            "missing_count": 0,
+            "match_percentage": 100.0,
+            "missing_answers": [],
+            "manual_review_count": 0,
+            "manual_review_answers": []
+        }
+    ]
+}
