@@ -46,11 +46,16 @@ class ContractExtraction(BaseModel):
     document_id: str
     document_name: str
 
-    parties: list[ExtractedField] = Field(
-        default_factory=list
-    )
-
+    contract_type: ExtractedField
+    parties: ExtractedField
     agreement_date: ExtractedField
     effective_date: ExtractedField
     expiration_date: ExtractedField
+    payment_terms: ExtractedField
+    renewal_terms: ExtractedField
+    termination_terms: ExtractedField
     governing_law: ExtractedField
+    liability_terms: ExtractedField
+    confidentiality_terms: ExtractedField
+    dispute_resolution: ExtractedField
+    obligations: ExtractedField
