@@ -5,3 +5,5 @@ python-multipart
 pydantic-settings
 pytest
 httpx
+sentence-transformers
+faiss-cpu
