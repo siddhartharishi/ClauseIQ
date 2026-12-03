@@ -1,4 +1,4 @@
-# ClauseIQ — AI Contract Intelligence
+# ClauseIQ — AI Document Intelligence
 
 Initial scaffold for the ClauseIQ backend and document evaluation workspace.
 
